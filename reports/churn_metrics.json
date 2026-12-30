@@ -1,0 +1,128 @@
+{
+  "target": "Churn",
+  "rows_total": 7043,
+  "positive_rate": 0.2654,
+  "models": {
+    "logistic_regression": {
+      "roc_auc": 0.8416,
+      "gini": 0.6833,
+      "pr_auc": 0.6327,
+      "threshold_05": {
+        "precision": 0.5043,
+        "recall": 0.7834,
+        "f1": 0.6136,
+        "cost": 69300.0
+      },
+      "optimal_threshold": {
+        "threshold": 0.32,
+        "precision": 0.4365,
+        "recall": 0.9198,
+        "f1": 0.5921,
+        "cost": 59400.0,
+        "savings_vs_05": 9900.0,
+        "confusion_matrix": {
+          "tn": 591,
+          "fp": 444,
+          "fn": 30,
+          "tp": 344
+        }
+      },
+      "cv_pr_auc_mean": 0.66,
+      "top_features": [
+        {
+          "feature": "num__tenure",
+          "coef": -1.1544
+        },
+        {
+          "feature": "cat__Contract_Two year",
+          "coef": -0.7755
+        },
+        {
+          "feature": "cat__InternetService_Fiber optic",
+          "coef": 0.708
+        },
+        {
+          "feature": "num__MonthlyCharges",
+          "coef": -0.6761
+        },
+        {
+          "feature": "cat__Contract_Month-to-month",
+          "coef": 0.6577
+        },
+        {
+          "feature": "cat__InternetService_DSL",
+          "coef": -0.6225
+        },
+        {
+          "feature": "num__TotalCharges",
+          "coef": 0.4897
+        },
+        {
+          "feature": "cat__StreamingTV_No internet service",
+          "coef": -0.2754
+        },
+        {
+          "feature": "cat__DeviceProtection_No internet service",
+          "coef": -0.2754
+        },
+        {
+          "feature": "cat__TechSupport_No internet service",
+          "coef": -0.2754
+        }
+      ]
+    },
+    "random_forest": {
+      "roc_auc": 0.8212,
+      "gini": 0.6423,
+      "pr_auc": 0.6109,
+      "threshold_05": {
+        "precision": 0.6181,
+        "recall": 0.4759,
+        "f1": 0.5378,
+        "cost": 109000.0
+      },
+      "optimal_threshold": {
+        "threshold": 0.16,
+        "precision": 0.4426,
+        "recall": 0.877,
+        "f1": 0.5883,
+        "cost": 64300.0,
+        "savings_vs_05": 44700.0,
+        "confusion_matrix": {
+          "tn": 622,
+          "fp": 413,
+          "fn": 46,
+          "tp": 328
+        }
+      },
+      "cv_pr_auc_mean": 0.6114
+    },
+    "hist_gradient_boosting": {
+      "roc_auc": 0.8338,
+      "gini": 0.6675,
+      "pr_auc": 0.6383,
+      "threshold_05": {
+        "precision": 0.6311,
+        "recall": 0.5214,
+        "f1": 0.571,
+        "cost": 100900.0
+      },
+      "optimal_threshold": {
+        "threshold": 0.14,
+        "precision": 0.4502,
+        "recall": 0.8824,
+        "f1": 0.5962,
+        "cost": 62300.0,
+        "savings_vs_05": 38600.0,
+        "confusion_matrix": {
+          "tn": 632,
+          "fp": 403,
+          "fn": 44,
+          "tp": 330
+        }
+      },
+      "cv_pr_auc_mean": 0.6487
+    }
+  },
+  "best_model": "logistic_regression"
+}
